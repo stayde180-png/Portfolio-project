@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Box Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!-- Home Section Design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Shubham Tayde</h1>
+            <h3>And I'm a <span>Frontend Developer</span></h3>
+            <p>Dedicated Frontend Developer with strong knowledge of HTML, CSS, JavaScript and React, building
+                responsive and dynamic user interfaces.</p>
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+            </div>
+            <a href="./Resume_.pdf" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src="Shubham.png">
+        </div>
+    </section>
+
+    <!-- About ectin Design -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="Shubham.png">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About<span>Me</span></h2>
+            <h3>Frontend Developer</h3>
+            <p>I am a creative and passionate Frontend Developer with a keen eye for detail
+                and a strong focus on building responsive, user-friendly web applications.
+                I enjoy transforming complex problems into simple, elegant solutions using
+                modern web technologies. I am continuously learning and adapting to the ever-evolving digital landscape.
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- Services Section Design-->
+    <section class="services" id="services">
+        <h2 class="heading">Our<span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Responsive Web Development</h3>
+                <p>I build fully responsive and modern websites using HTML, CSS and JavaScript that work perfectly on
+                    all devices.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3>React.js</h3>
+                <h3>Development</h3>
+                <p>I create dynamic and interactive user interfaces using React with reusable components and clean
+                    architecture.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bx-bar-chart-alt'></i>
+                <h3>UI/UX</h3>
+                <h3>Implementation</h3>
+                <p>I convert Figma or design mockups into pixel-perfect, user-friendly web interfaces with smooth
+                    animations.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest<span>Project</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="https://upload.wikimedia.org/wikipedia/en/5/57/KFC_logo-image.svg">
+                <div class="portfolio-layer">
+                    <h4>KFC</h4>
+                    <p>A fully responsive KFC website clone built using React.
+                        Implemented reusable components, dynamic routing and interactive UI for a modern user
+                        experience.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img
+                    src="https://img.freepik.com/premium-vector/minimalist-food-delivery-logo-design-modern-simple-branding-delivery-services_838011-283.jpg">
+                <div class="portfolio-layer">
+                    <h4>Food-Delivery</h4>
+                    <p>A responsive food ordering website built using HTML, CSS and JavaScript with cart functionality
+                        and interactive user interface.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="https://thumbs.dreamstime.com/b/amazon-logo-editorial-vector-illustration-market-136495269.jpg">
+                <div class="portfolio-layer">
+                    <h4>Amazon</h4>
+                    <p>A fully responsive e-commerce web application built using React.js.
+                        Implemented reusable components, dynamic routing, product listing, and add-to-cart functionality
+                        to deliver a smooth and interactive shopping experience..</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Contact Section Design-->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact<span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer Design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2023 by Codehal | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
